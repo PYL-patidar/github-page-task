@@ -41,7 +41,7 @@ github-pages-task/
 
 The static website is successfully hosted using GitHub Pages.
 
-**Live Website:** Add your GitHub Pages URL here.
+**Live Website:** [Add your GitHub Pages URL here.](https://pyl-patidar.github.io/github-page-task/)
 
 ## Author
 Payal Patidar
